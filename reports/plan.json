@@ -1,0 +1,686 @@
+{
+  "parameters": {
+    "defect_rate_per_m": 0.02,
+    "awkward_factor": 1.5,
+    "awkward_above": 0.75,
+    "detector_recall": 0.9032258064516129,
+    "detector_precision": 0.84,
+    "capacity_share": 0.25
+  },
+  "population": {
+    "joints": 40,
+    "weld_length_m": 446.10355758770356,
+    "expected_defects_present": 10.844512869828783
+  },
+  "recommendation": {
+    "joints_inspected": 10,
+    "weld_metres_inspected": 161.64696803155937,
+    "expected_defects_found": 3.436233421457553,
+    "expected_defects_missed": 7.40827944837123,
+    "risk_retired_share": 0.3643562886361104
+  },
+  "risk_retired_by_order": {
+    "as_modelled": 0.2472906578430249,
+    "longest_weld": 0.34755784630633,
+    "risk": 0.3643562886361104
+  },
+  "top_joints": [
+    {
+      "model": "Infra-Bridge",
+      "name_a": "road river bridge - main girder",
+      "name_b": "road river bridge - main girder",
+      "class_a": "IfcBeam",
+      "class_b": "IfcBeam",
+      "weld_length_m": 23.12954213687814,
+      "criticality": 1.0,
+      "defect_probability": 0.5003694052457144,
+      "risk_retired_if_inspected": 0.45194655957677426
+    },
+    {
+      "model": "Infra-Bridge",
+      "name_a": "road river bridge - main girder",
+      "name_b": "road river bridge - main girder",
+      "class_a": "IfcBeam",
+      "class_b": "IfcBeam",
+      "weld_length_m": 23.12954213687811,
+      "criticality": 1.0,
+      "defect_probability": 0.500369405245714,
+      "risk_retired_if_inspected": 0.451946559576774
+    },
+    {
+      "model": "Infra-Bridge",
+      "name_a": "road river bridge - main girder",
+      "name_b": "road river bridge - main girder",
+      "class_a": "IfcBeam",
+      "class_b": "IfcBeam",
+      "weld_length_m": 18.55335703420027,
+      "criticality": 1.0,
+      "defect_probability": 0.4268459275283243,
+      "risk_retired_if_inspected": 0.3855382571223574
+    },
+    {
+      "model": "Infra-Bridge",
+      "name_a": "rail bridge - arch segment",
+      "name_b": "rail bridge - arch segment",
+      "class_a": "IfcMember",
+      "class_b": "IfcMember",
+      "weld_length_m": 14.230649826491081,
+      "criticality": 0.8204944251931015,
+      "defect_probability": 0.34748391894550423,
+      "risk_retired_if_inspected": 0.2575174617255825
+    },
+    {
+      "model": "Infra-Bridge",
+      "name_a": "rail bridge - arch segment",
+      "name_b": "rail bridge - arch segment",
+      "class_a": "IfcMember",
+      "class_b": "IfcMember",
+      "weld_length_m": 14.230649826491081,
+      "criticality": 0.8204944251931015,
+      "defect_probability": 0.34748391894550423,
+      "risk_retired_if_inspected": 0.2575174617255825
+    },
+    {
+      "model": "Infra-Bridge",
+      "name_a": "rail bridge - arch segment",
+      "name_b": "rail bridge - arch segment",
+      "class_a": "IfcMember",
+      "class_b": "IfcMember",
+      "weld_length_m": 14.230649826491067,
+      "criticality": 0.8204944251931015,
+      "defect_probability": 0.3474839189455039,
+      "risk_retired_if_inspected": 0.25751746172558226
+    },
+    {
+      "model": "Infra-Bridge",
+      "name_a": "rail bridge - arch segment",
+      "name_b": "rail bridge - arch segment",
+      "class_a": "IfcMember",
+      "class_b": "IfcMember",
+      "weld_length_m": 14.230649826491067,
+      "criticality": 0.8204944251931015,
+      "defect_probability": 0.3474839189455039,
+      "risk_retired_if_inspected": 0.25751746172558226
+    },
+    {
+      "model": "Infra-Bridge",
+      "name_a": "rail bridge - arch segment",
+      "name_b": "rail bridge - arch segment",
+      "class_a": "IfcMember",
+      "class_b": "IfcMember",
+      "weld_length_m": 14.230649826491067,
+      "criticality": 0.8204944251931015,
+      "defect_probability": 0.3474839189455039,
+      "risk_retired_if_inspected": 0.25751746172558226
+    },
+    {
+      "model": "Infra-Bridge",
+      "name_a": "rail bridge - pierstem",
+      "name_b": "rail bridge - arch segment",
+      "class_a": "IfcColumn",
+      "class_b": "IfcMember",
+      "weld_length_m": 12.840638795573739,
+      "criticality": 0.8017543441920227,
+      "defect_probability": 0.3196984776475088,
+      "risk_retired_if_inspected": 0.23151451651590518
+    },
+    {
+      "model": "Infra-Bridge",
+      "name_a": "rail bridge - pierstem",
+      "name_b": "rail bridge - arch segment",
+      "class_a": "IfcColumn",
+      "class_b": "IfcMember",
+      "weld_length_m": 12.840638795573739,
+      "criticality": 0.8017543441920227,
+      "defect_probability": 0.3196984776475088,
+      "risk_retired_if_inspected": 0.23151451651590518
+    }
+  ],
+  "curves": [
+    {
+      "order": "risk",
+      "capacity_share": 0.0,
+      "joints_inspected": 0,
+      "weld_metres_inspected": 0.0,
+      "risk_retired_share": 0.0,
+      "expected_defects_found": 0.0
+    },
+    {
+      "order": "risk",
+      "capacity_share": 0.05,
+      "joints_inspected": 2,
+      "weld_metres_inspected": 46.25908427375625,
+      "risk_retired_share": 0.10833354367284244,
+      "expected_defects_found": 0.9038931191535481
+    },
+    {
+      "order": "risk",
+      "capacity_share": 0.1,
+      "joints_inspected": 4,
+      "weld_metres_inspected": 79.0430911344476,
+      "risk_retired_share": 0.1854051612409923,
+      "expected_defects_found": 1.6032878191944255
+    },
+    {
+      "order": "risk",
+      "capacity_share": 0.15000000000000002,
+      "joints_inspected": 6,
+      "weld_metres_inspected": 107.50439078742974,
+      "risk_retired_share": 0.24713320982375572,
+      "expected_defects_found": 2.231000705031465
+    },
+    {
+      "order": "risk",
+      "capacity_share": 0.2,
+      "joints_inspected": 8,
+      "weld_metres_inspected": 135.9656904404119,
+      "risk_retired_share": 0.3088612584065192,
+      "expected_defects_found": 2.8587135908685046
+    },
+    {
+      "order": "risk",
+      "capacity_share": 0.25,
+      "joints_inspected": 10,
+      "weld_metres_inspected": 161.64696803155937,
+      "risk_retired_share": 0.3643562886361104,
+      "expected_defects_found": 3.436233421457553
+    },
+    {
+      "order": "risk",
+      "capacity_share": 0.30000000000000004,
+      "joints_inspected": 12,
+      "weld_metres_inspected": 187.32824562270685,
+      "risk_retired_share": 0.41985131886570165,
+      "expected_defects_found": 4.013753252046601
+    },
+    {
+      "order": "risk",
+      "capacity_share": 0.35000000000000003,
+      "joints_inspected": 14,
+      "weld_metres_inspected": 213.00952321385432,
+      "risk_retired_share": 0.4753463490952928,
+      "expected_defects_found": 4.59127308263565
+    },
+    {
+      "order": "risk",
+      "capacity_share": 0.4,
+      "joints_inspected": 16,
+      "weld_metres_inspected": 238.69080080500174,
+      "risk_retired_share": 0.530841379324884,
+      "expected_defects_found": 5.168792913224697
+    },
+    {
+      "order": "risk",
+      "capacity_share": 0.45,
+      "joints_inspected": 18,
+      "weld_metres_inspected": 260.7902457413257,
+      "risk_retired_share": 0.5842870257408594,
+      "expected_defects_found": 5.678194988918433
+    },
+    {
+      "order": "risk",
+      "capacity_share": 0.5,
+      "joints_inspected": 20,
+      "weld_metres_inspected": 282.3602678142436,
+      "risk_retired_share": 0.6352627279488489,
+      "expected_defects_found": 6.177383359175364
+    },
+    {
+      "order": "risk",
+      "capacity_share": 0.55,
+      "joints_inspected": 22,
+      "weld_metres_inspected": 304.0598040694389,
+      "risk_retired_share": 0.6848011035986143,
+      "expected_defects_found": 6.679145976261335
+    },
+    {
+      "order": "risk",
+      "capacity_share": 0.6000000000000001,
+      "joints_inspected": 24,
+      "weld_metres_inspected": 324.82247498983946,
+      "risk_retired_share": 0.732577063237302,
+      "expected_defects_found": 7.162567668188167
+    },
+    {
+      "order": "risk",
+      "capacity_share": 0.65,
+      "joints_inspected": 26,
+      "weld_metres_inspected": 342.9054135752173,
+      "risk_retired_share": 0.7761127653392368,
+      "expected_defects_found": 7.590847833655159
+    },
+    {
+      "order": "risk",
+      "capacity_share": 0.7000000000000001,
+      "joints_inspected": 28,
+      "weld_metres_inspected": 364.8508691723623,
+      "risk_retired_share": 0.8157381625240454,
+      "expected_defects_found": 8.001190245850546
+    },
+    {
+      "order": "risk",
+      "capacity_share": 0.75,
+      "joints_inspected": 30,
+      "weld_metres_inspected": 385.70674220720787,
+      "risk_retired_share": 0.85277634755998,
+      "expected_defects_found": 8.387721520759728
+    },
+    {
+      "order": "risk",
+      "capacity_share": 0.8,
+      "joints_inspected": 32,
+      "weld_metres_inspected": 398.8454800217038,
+      "risk_retired_share": 0.8878862929895582,
+      "expected_defects_found": 8.710852243185686
+    },
+    {
+      "order": "risk",
+      "capacity_share": 0.8500000000000001,
+      "joints_inspected": 34,
+      "weld_metres_inspected": 410.7331387953565,
+      "risk_retired_share": 0.9199211804834808,
+      "expected_defects_found": 9.005681990486433
+    },
+    {
+      "order": "risk",
+      "capacity_share": 0.9,
+      "joints_inspected": 36,
+      "weld_metres_inspected": 421.36081643679944,
+      "risk_retired_share": 0.9488446957567589,
+      "expected_defects_found": 9.271876547925965
+    },
+    {
+      "order": "risk",
+      "capacity_share": 0.9500000000000001,
+      "joints_inspected": 38,
+      "weld_metres_inspected": 437.9282501516163,
+      "risk_retired_share": 0.977347455367648,
+      "expected_defects_found": 9.586563549509506
+    },
+    {
+      "order": "risk",
+      "capacity_share": 1.0,
+      "joints_inspected": 40,
+      "weld_metres_inspected": 446.10355758770356,
+      "risk_retired_share": 1.0,
+      "expected_defects_found": 9.795043882425997
+    },
+    {
+      "order": "longest_weld",
+      "capacity_share": 0.0,
+      "joints_inspected": 0,
+      "weld_metres_inspected": 0.0,
+      "risk_retired_share": 0.0,
+      "expected_defects_found": 0.0
+    },
+    {
+      "order": "longest_weld",
+      "capacity_share": 0.05,
+      "joints_inspected": 2,
+      "weld_metres_inspected": 46.25908427375625,
+      "risk_retired_share": 0.10833354367284244,
+      "expected_defects_found": 0.9038931191535481
+    },
+    {
+      "order": "longest_weld",
+      "capacity_share": 0.1,
+      "joints_inspected": 4,
+      "weld_metres_inspected": 79.0430911344476,
+      "risk_retired_share": 0.1854051612409923,
+      "expected_defects_found": 1.6032878191944255
+    },
+    {
+      "order": "longest_weld",
+      "capacity_share": 0.15000000000000002,
+      "joints_inspected": 6,
+      "weld_metres_inspected": 107.50439078742977,
+      "risk_retired_share": 0.23561747948227943,
+      "expected_defects_found": 2.1408684686451513
+    },
+    {
+      "order": "longest_weld",
+      "capacity_share": 0.2,
+      "joints_inspected": 8,
+      "weld_metres_inspected": 135.9656904404119,
+      "risk_retired_share": 0.2858297977235666,
+      "expected_defects_found": 2.6784491180958776
+    },
+    {
+      "order": "longest_weld",
+      "capacity_share": 0.25,
+      "joints_inspected": 10,
+      "weld_metres_inspected": 164.426990093394,
+      "risk_retired_share": 0.34755784630633,
+      "expected_defects_found": 3.3061620039329167
+    },
+    {
+      "order": "longest_weld",
+      "capacity_share": 0.30000000000000004,
+      "joints_inspected": 12,
+      "weld_metres_inspected": 190.1082676845415,
+      "risk_retired_share": 0.40305287653592126,
+      "expected_defects_found": 3.883681834521965
+    },
+    {
+      "order": "longest_weld",
+      "capacity_share": 0.35000000000000003,
+      "joints_inspected": 14,
+      "weld_metres_inspected": 215.78954527568897,
+      "risk_retired_share": 0.45854790676551244,
+      "expected_defects_found": 4.461201665111013
+    },
+    {
+      "order": "longest_weld",
+      "capacity_share": 0.4,
+      "joints_inspected": 16,
+      "weld_metres_inspected": 241.47082286683644,
+      "risk_retired_share": 0.5140429369951035,
+      "expected_defects_found": 5.038721495700061
+    },
+    {
+      "order": "longest_weld",
+      "capacity_share": 0.45,
+      "joints_inspected": 18,
+      "weld_metres_inspected": 267.1521004579839,
+      "risk_retired_share": 0.5695379672246946,
+      "expected_defects_found": 5.616241326289108
+    },
+    {
+      "order": "longest_weld",
+      "capacity_share": 0.5,
+      "joints_inspected": 20,
+      "weld_metres_inspected": 290.2049170800487,
+      "risk_retired_share": 0.6217481894890686,
+      "expected_defects_found": 6.144312113982635
+    },
+    {
+      "order": "longest_weld",
+      "capacity_share": 0.55,
+      "joints_inspected": 22,
+      "weld_metres_inspected": 312.8149133790859,
+      "risk_retired_share": 0.6608820468910611,
+      "expected_defects_found": 6.586880125139052
+    },
+    {
+      "order": "longest_weld",
+      "capacity_share": 0.6000000000000001,
+      "joints_inspected": 24,
+      "weld_metres_inspected": 333.6039895904392,
+      "risk_retired_share": 0.7100313679989277,
+      "expected_defects_found": 7.070825841888521
+    },
+    {
+      "order": "longest_weld",
+      "capacity_share": 0.65,
+      "joints_inspected": 26,
+      "weld_metres_inspected": 354.32374886894087,
+      "risk_retired_share": 0.7594318063311161,
+      "expected_defects_found": 7.5533957221520645
+    },
+    {
+      "order": "longest_weld",
+      "capacity_share": 0.7000000000000001,
+      "joints_inspected": 28,
+      "weld_metres_inspected": 374.82030306668565,
+      "risk_retired_share": 0.8083839551358091,
+      "expected_defects_found": 8.031525590164295
+    },
+    {
+      "order": "longest_weld",
+      "capacity_share": 0.75,
+      "joints_inspected": 30,
+      "weld_metres_inspected": 390.386517148372,
+      "risk_retired_share": 0.8492565987801113,
+      "expected_defects_found": 8.407692704827934
+    },
+    {
+      "order": "longest_weld",
+      "capacity_share": 0.8,
+      "joints_inspected": 32,
+      "weld_metres_inspected": 403.5811092639745,
+      "risk_retired_share": 0.8845014625809297,
+      "expected_defects_found": 8.732065134417889
+    },
+    {
+      "order": "longest_weld",
+      "capacity_share": 0.8500000000000001,
+      "joints_inspected": 34,
+      "weld_metres_inspected": 416.63909883919854,
+      "risk_retired_share": 0.919415957202448,
+      "expected_defects_found": 9.053397045708305
+    },
+    {
+      "order": "longest_weld",
+      "capacity_share": 0.9,
+      "joints_inspected": 36,
+      "weld_metres_inspected": 427.35197576559665,
+      "risk_retired_share": 0.9485530804262803,
+      "expected_defects_found": 9.321557521651382
+    },
+    {
+      "order": "longest_weld",
+      "capacity_share": 0.9500000000000001,
+      "joints_inspected": 38,
+      "weld_metres_inspected": 437.92825015161634,
+      "risk_retired_share": 0.977347455367648,
+      "expected_defects_found": 9.586563549509508
+    },
+    {
+      "order": "longest_weld",
+      "capacity_share": 1.0,
+      "joints_inspected": 40,
+      "weld_metres_inspected": 446.10355758770356,
+      "risk_retired_share": 1.0,
+      "expected_defects_found": 9.795043882425997
+    },
+    {
+      "order": "as_modelled",
+      "capacity_share": 0.0,
+      "joints_inspected": 0,
+      "weld_metres_inspected": 0.0,
+      "risk_retired_share": 0.0,
+      "expected_defects_found": 0.0
+    },
+    {
+      "order": "as_modelled",
+      "capacity_share": 0.05,
+      "joints_inspected": 2,
+      "weld_metres_inspected": 21.699536255195266,
+      "risk_retired_share": 0.049538375649765466,
+      "expected_defects_found": 0.5017626170859704
+    },
+    {
+      "order": "as_modelled",
+      "capacity_share": 0.1,
+      "joints_inspected": 4,
+      "weld_metres_inspected": 43.78159439271873,
+      "risk_retired_share": 0.10099794035054621,
+      "expected_defects_found": 1.0051679690049484
+    },
+    {
+      "order": "as_modelled",
+      "capacity_share": 0.15000000000000002,
+      "joints_inspected": 6,
+      "weld_metres_inspected": 69.4628719838662,
+      "risk_retired_share": 0.15649297058013736,
+      "expected_defects_found": 1.5826877995939965
+    },
+    {
+      "order": "as_modelled",
+      "capacity_share": 0.2,
+      "joints_inspected": 8,
+      "weld_metres_inspected": 96.53416060593099,
+      "risk_retired_share": 0.20358877964483835,
+      "expected_defects_found": 2.095171921420726
+    },
+    {
+      "order": "as_modelled",
+      "capacity_share": 0.25,
+      "joints_inspected": 10,
+      "weld_metres_inspected": 113.42440773768485,
+      "risk_retired_share": 0.2472906578430249,
+      "expected_defects_found": 2.497377601343397
+    },
+    {
+      "order": "as_modelled",
+      "capacity_share": 0.30000000000000004,
+      "joints_inspected": 12,
+      "weld_metres_inspected": 132.9688963848974,
+      "risk_retired_share": 0.28110070942956933,
+      "expected_defects_found": 2.854199086595368
+    },
+    {
+      "order": "as_modelled",
+      "capacity_share": 0.35000000000000003,
+      "joints_inspected": 14,
+      "weld_metres_inspected": 162.82725156861628,
+      "risk_retired_share": 0.3414784450124979,
+      "expected_defects_found": 3.422515596162907
+    },
+    {
+      "order": "as_modelled",
+      "capacity_share": 0.4,
+      "joints_inspected": 16,
+      "weld_metres_inspected": 173.48427419390785,
+      "risk_retired_share": 0.3703596900434628,
+      "expected_defects_found": 3.6883211238341307
+    },
+    {
+      "order": "as_modelled",
+      "capacity_share": 0.45,
+      "joints_inspected": 18,
+      "weld_metres_inspected": 190.5459314871755,
+      "risk_retired_share": 0.41206795484864356,
+      "expected_defects_found": 4.089699431536188
+    },
+    {
+      "order": "as_modelled",
+      "capacity_share": 0.5,
+      "joints_inspected": 20,
+      "weld_metres_inspected": 208.64900584804744,
+      "risk_retired_share": 0.45414808726816785,
+      "expected_defects_found": 4.510368095969073
+    },
+    {
+      "order": "as_modelled",
+      "capacity_share": 0.55,
+      "joints_inspected": 22,
+      "weld_metres_inspected": 235.7202944701122,
+      "risk_retired_share": 0.5127596266743452,
+      "expected_defects_found": 5.112984454182118
+    },
+    {
+      "order": "as_modelled",
+      "capacity_share": 0.6000000000000001,
+      "joints_inspected": 24,
+      "weld_metres_inspected": 258.91255972946374,
+      "risk_retired_share": 0.5667062810365745,
+      "expected_defects_found": 5.642865416188086
+    },
+    {
+      "order": "as_modelled",
+      "capacity_share": 0.65,
+      "joints_inspected": 26,
+      "weld_metres_inspected": 278.54224766163145,
+      "risk_retired_share": 0.6122456709151494,
+      "expected_defects_found": 6.091785056329917
+    },
+    {
+      "order": "as_modelled",
+      "capacity_share": 0.7000000000000001,
+      "joints_inspected": 28,
+      "weld_metres_inspected": 308.16041046648564,
+      "risk_retired_share": 0.6837719646583,
+      "expected_defects_found": 6.703498165984129
+    },
+    {
+      "order": "as_modelled",
+      "capacity_share": 0.75,
+      "joints_inspected": 30,
+      "weld_metres_inspected": 328.7158550327133,
+      "risk_retired_share": 0.7317965830079989,
+      "expected_defects_found": 7.178876286941834
+    },
+    {
+      "order": "as_modelled",
+      "capacity_share": 0.8,
+      "joints_inspected": 32,
+      "weld_metres_inspected": 345.51675421430673,
+      "risk_retired_share": 0.7722917174153235,
+      "expected_defects_found": 7.579172904621346
+    },
+    {
+      "order": "as_modelled",
+      "capacity_share": 0.8500000000000001,
+      "joints_inspected": 34,
+      "weld_metres_inspected": 370.11553685552167,
+      "risk_retired_share": 0.8263570407914597,
+      "expected_defects_found": 8.134478181091962
+    },
+    {
+      "order": "as_modelled",
+      "capacity_share": 0.9,
+      "joints_inspected": 36,
+      "weld_metres_inspected": 391.8150731107169,
+      "risk_retired_share": 0.8758954164412253,
+      "expected_defects_found": 8.636240798177932
+    },
+    {
+      "order": "as_modelled",
+      "capacity_share": 0.9500000000000001,
+      "joints_inspected": 38,
+      "weld_metres_inspected": 408.7433656243343,
+      "risk_retired_share": 0.9149692038721969,
+      "expected_defects_found": 9.0292408799307
+    },
+    {
+      "order": "as_modelled",
+      "capacity_share": 1.0,
+      "joints_inspected": 40,
+      "weld_metres_inspected": 446.1035575877035,
+      "risk_retired_share": 0.9999999999999998,
+      "expected_defects_found": 9.795043882425997
+    }
+  ],
+  "sensitivity": [
+    {
+      "defect_rate_per_m": 0.005,
+      "expected_defects_present": 3.098237200784017,
+      "expected_defects_found": 1.0280553148008922,
+      "risk_retired_share": 0.38236303054883014,
+      "top_ten_unchanged": true
+    },
+    {
+      "defect_rate_per_m": 0.01,
+      "expected_defects_present": 5.920431252104065,
+      "expected_defects_found": 1.9335429993656772,
+      "risk_retired_share": 0.3760642551672676,
+      "top_ten_unchanged": true
+    },
+    {
+      "defect_rate_per_m": 0.02,
+      "expected_defects_present": 10.844512869828783,
+      "expected_defects_found": 3.436233421457553,
+      "risk_retired_share": 0.3643562886361104,
+      "top_ten_unchanged": true
+    },
+    {
+      "defect_rate_per_m": 0.05,
+      "expected_defects_present": 21.32370920452684,
+      "expected_defects_found": 6.216592450496505,
+      "risk_retired_share": 0.3355907256924048,
+      "top_ten_unchanged": false
+    },
+    {
+      "defect_rate_per_m": 0.1,
+      "expected_defects_present": 30.501341833336596,
+      "expected_defects_found": 8.00106033552648,
+      "risk_retired_share": 0.30591533392156117,
+      "top_ten_unchanged": false
+    }
+  ],
+  "what_the_ordering_buys": {
+    "over_random": 0.11706563079308552,
+    "over_longest_weld_first": 0.016798442329780394
+  }
+}

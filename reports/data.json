@@ -1,0 +1,47 @@
+{
+  "generated": "2026-12-11",
+  "machine": "Darwin x86_64, Python 3.10.13",
+  "sources": [
+    {
+      "name": "weld_images",
+      "url": "https://huggingface.co/datasets/rikkarth/welding-defect-object-detection",
+      "publisher": "rikkarth on Hugging Face, mirroring sukmaadhiwijaya on Kaggle",
+      "licence": "CC0 1.0 Public Domain",
+      "note": "2,028 photographs of welds with 5,686 bounding boxes in YOLO and COCO format, three classes: Bad Weld, Good Weld, Defect. Split train/valid/test by the publisher; this project keeps that split rather than reshuffling, so the test images stay unseen."
+    },
+    {
+      "name": "ifc_models",
+      "url": "https://github.com/buildingSMART/Sample-Test-Files",
+      "publisher": "buildingSMART International",
+      "licence": "Published by buildingSMART as reference sample files",
+      "note": "The official IFC 4 ADD2 TC1 Simple-Scene reference models. Building-Structural and Infra-Bridge carry the beams, columns, members and plates that a steel fabricator would weld, so they are the two models read here."
+    }
+  ],
+  "boxes": 5597,
+  "boxes_by_class": {
+    "Good Weld": 2322,
+    "Defect": 1915,
+    "Bad Weld": 1360
+  },
+  "images": 2021,
+  "source_photographs": 1311,
+  "published_split": {
+    "train": 4515,
+    "valid": 784,
+    "test": 298
+  },
+  "leak_check": {
+    "sources": 1311,
+    "sources_crossing_split": 1,
+    "crossings": {
+      "Screenshot-2022-12-05-223445_jpeg": [
+        "test",
+        "train"
+      ]
+    },
+    "files_involved": [
+      "Screenshot-2022-12-05-223445_jpeg_jpg.rf.7e5488a527b56de8258df2cb6eb4b147.jpg",
+      "Screenshot-2022-12-05-223445_jpeg_jpg.rf.e35a047d0ee08846662cb19b302fb1a7.jpg"
+    ]
+  }
+}

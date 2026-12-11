@@ -1,0 +1,21 @@
+{
+  "method": "Weldable members are read from the IFC with IfcOpenShell and their world-aligned extents taken from the geometry. Neither reference model states its connections, so joints are inferred where two solids come within 0.05 m; the weld is taken to run round the rectangle where they meet.",
+  "criticality": "A stated ranking by IFC class, raised where both members carry many joints. It is not a structural analysis and a company deployment would take it from the design engineer.",
+  "models": [
+    "Infra-Bridge"
+  ],
+  "joints": 40,
+  "members_joined": 23,
+  "weld_length_m": 446.10355758770356,
+  "median_joint_length_m": 11.304998149518616,
+  "evidence": {
+    "geometry": 40
+  },
+  "joints_by_class_pair": {
+    "IfcBeam + IfcBeam": 20,
+    "IfcColumn + IfcMember": 8,
+    "IfcMember + IfcMember": 7,
+    "IfcBeam + IfcColumn": 5
+  },
+  "top_decile_share_of_weld_length": 0.15444865626845947
+}

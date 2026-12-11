@@ -1,0 +1,163 @@
+{
+  "task": "Does this weld bead need rework? Bad Weld against Good Weld crops.",
+  "data": {
+    "boxes_total": 5597,
+    "quality_crops": 3682,
+    "train_crops": 3473,
+    "held_out_crops": 209,
+    "rework_share_train": 0.3648142816009214,
+    "rework_share_held_out": 0.4449760765550239,
+    "source_photographs": 1231,
+    "leak_check": {
+      "sources": 1311,
+      "sources_crossing_split": 1,
+      "crossings": {
+        "Screenshot-2022-12-05-223445_jpeg": [
+          "test",
+          "train"
+        ]
+      },
+      "files_involved": [
+        "Screenshot-2022-12-05-223445_jpeg_jpg.rf.7e5488a527b56de8258df2cb6eb4b147.jpg",
+        "Screenshot-2022-12-05-223445_jpeg_jpg.rf.e35a047d0ee08846662cb19b302fb1a7.jpg"
+      ]
+    }
+  },
+  "selection": {
+    "folds": 5,
+    "tolerance": 0.01,
+    "scores": [
+      {
+        "method": "resnet18_gbm",
+        "average_precision": 0.8214850905386366,
+        "roc_auc": 0.8878991857608689,
+        "balanced_accuracy": 0.7752307511765644,
+        "brier": 0.13875481384230917,
+        "seconds": 47.59008993100724
+      },
+      {
+        "method": "handmade_gbm",
+        "average_precision": 0.8097009779703108,
+        "roc_auc": 0.8795034851495634,
+        "balanced_accuracy": 0.7839069524816082,
+        "brier": 0.1378099646345158,
+        "seconds": 5.677431710995734
+      },
+      {
+        "method": "mobilenet_logreg",
+        "average_precision": 0.8025807647988976,
+        "roc_auc": 0.8738462441171778,
+        "balanced_accuracy": 0.7828393324942164,
+        "brier": 0.15689499558029707,
+        "seconds": 1.7864120189915411
+      },
+      {
+        "method": "resnet18_logreg",
+        "average_precision": 0.7756781944066196,
+        "roc_auc": 0.8564204963001816,
+        "balanced_accuracy": 0.7675683237435966,
+        "brier": 0.16732189441835874,
+        "seconds": 0.8279543920070864
+      },
+      {
+        "method": "handmade_logreg",
+        "average_precision": 0.6624133568403475,
+        "roc_auc": 0.7784012319132508,
+        "balanced_accuracy": 0.6942127411715626,
+        "brier": 0.19287201866675824,
+        "seconds": 0.16233528501470573
+      }
+    ],
+    "rule": "Methods statistically tied with the leader under a paired bootstrap over source photographs are candidates; the cheapest candidate to run is shipped, ties broken on calibration.",
+    "paired_comparisons": [
+      {
+        "mean_difference": 0.012036822913668623,
+        "ci_low": -0.013503682232587333,
+        "ci_high": 0.0371256728536732,
+        "tied": true,
+        "method": "handmade_gbm",
+        "against": "resnet18_gbm"
+      },
+      {
+        "mean_difference": 0.018671181044784827,
+        "ci_low": -0.005323506286019455,
+        "ci_high": 0.042514928988388934,
+        "tied": true,
+        "method": "mobilenet_logreg",
+        "against": "resnet18_gbm"
+      },
+      {
+        "mean_difference": 0.04530520169693272,
+        "ci_low": 0.02715881743295469,
+        "ci_high": 0.06443144854443882,
+        "tied": false,
+        "method": "resnet18_logreg",
+        "against": "resnet18_gbm"
+      },
+      {
+        "mean_difference": 0.15786810101453166,
+        "ci_low": 0.12328976546072161,
+        "ci_high": 0.19283949843251,
+        "tied": false,
+        "method": "handmade_logreg",
+        "against": "resnet18_gbm"
+      }
+    ],
+    "winner": "handmade_gbm",
+    "winner_note": "The same hand-made vector into gradient boosting.",
+    "winner_seconds": 5.677431710995734,
+    "winner_deployment_cost": 0,
+    "tied_with_leader": [
+      "handmade_gbm",
+      "mobilenet_logreg"
+    ],
+    "leader_by_average_precision": "resnet18_gbm",
+    "winner_under_fixed_margin": "resnet18_gbm",
+    "majority_baseline": 0.6351857183990786
+  },
+  "held_out": {
+    "average_precision": 0.9456376776531714,
+    "roc_auc": 0.9497589914720059,
+    "balanced_accuracy": 0.8440396737115313,
+    "brier_raw": 0.09727277344167723,
+    "brier_calibrated": 0.12703890846725968,
+    "isotonic_calibration_helped": false,
+    "probabilities_used": "raw",
+    "interval": {
+      "average_precision_95ci": [
+        0.9126621251911499,
+        0.971799456287874
+      ],
+      "roc_auc_95ci": [
+        0.92121527854385,
+        0.9729619232345025
+      ],
+      "resamples": 2000
+    },
+    "operating_point": {
+      "recall_target": 0.9,
+      "threshold": 0.19775656811890868,
+      "recall": 0.9032258064516129,
+      "precision": 0.84,
+      "flagged_share": 0.4784688995215311,
+      "false_alarms_per_100_welds": 7.655502392344498,
+      "missed_reworks": 9
+    }
+  },
+  "near_ties": [
+    {
+      "method": "resnet18_gbm",
+      "cv_average_precision": 0.8214850905386366,
+      "held_out_average_precision": 0.9399946855754437,
+      "held_out_brier": 0.11117537208505937,
+      "cv_seconds": 47.59008993100724
+    },
+    {
+      "method": "mobilenet_logreg",
+      "cv_average_precision": 0.8025807647988976,
+      "held_out_average_precision": 0.8757412569302189,
+      "held_out_brier": 0.1617623409681285,
+      "cv_seconds": 1.7864120189915411
+    }
+  ]
+}
